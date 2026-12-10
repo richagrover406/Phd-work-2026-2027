@@ -11,6 +11,8 @@
 | `presentation/PRACTICE_Richa_Grover_DRC_Simulated_Results.pptx` | **Practice copy only.** Results slides filled from simulated data and labelled on every slide. |
 | `data/Richa_Grover_Survey_Database_384.xlsx` | Empty data-entry database for 384 respondents, with codebook, validation and auto-updating summary. |
 | `data/PRACTICE_Simulated_Survey_Data_384.xlsx` | **Simulated data for rehearsal.** 384 computer-generated responses, not survey results. |
+| `papers/CADE2027_Grover_Full_Paper_Draft.docx` | Full paper draft for CADE 2027. |
+| `papers/Embracing_Open_Standards_Pathway_to_Innovation_and_Secure_Digital_Transformation.docx` | Paper: Embracing Open Standards – Pathway to Innovation and Secure Digital Transformation. |
 | `analysis/analyse_survey_pls.py` | PLS-SEM analysis script (loadings, α, CR, AVE, VIF, HTMT, Fornell–Larcker, bootstrapped paths, R², f², mediation). |
 
 ## Important
