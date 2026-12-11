@@ -13,6 +13,7 @@
 | `data/PRACTICE_Simulated_Survey_Data_384.xlsx` | **Simulated data for rehearsal.** 384 computer-generated responses, not survey results. |
 | `papers/CADE2027_Grover_Full_Paper_Draft.docx` | Full paper draft for CADE 2027. |
 | `papers/Embracing_Open_Standards_Pathway_to_Innovation_and_Secure_Digital_Transformation.docx` | Paper: Embracing Open Standards – Pathway to Innovation and Secure Digital Transformation. |
+| `resources/README.md` | Reference reports and sources, with summaries and links (e.g., GlobeScan Healthy & Sustainable Living Report 2026). |
 | `analysis/analyse_survey_pls.py` | PLS-SEM analysis script (loadings, α, CR, AVE, VIF, HTMT, Fornell–Larcker, bootstrapped paths, R², f², mediation). |
 
 ## Important
